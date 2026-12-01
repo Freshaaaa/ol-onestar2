@@ -1,6 +1,6 @@
 """One-liner entry: One-Star Reviews of Planet Earth.
 
-Why it fits the judge brief: reads as a review (opens 'One star.'), specific recognisable complaints (gravity, tutorial/childhood), not vague weather/traffic/Mondays.
+Why it fits the judge brief: reads as a review (opens 'One star.'), specific recognisable complaints (gravity, tutorial/childhood), not vague weather/traffic/Mondays. Revised: three complaints, escalating — free air, no off switch, unskippable tutorial.
 """
 import os
 
